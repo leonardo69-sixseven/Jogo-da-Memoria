@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  gap: 12px;
+}
+
+.carta {
+  width: 100px;
+  height: 100px;
+  background-color: #3a3a5a;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: 0.2s;
+}
+
+.carta:hover {
+  background-color: #4a4a70;
+  transform: scale(1.05);
+}
+
+.revelada {
+  background-color: #4cd964;
+  color: #000;
+  font-size: 32px;
+  transform: scale(1.1);
+}
